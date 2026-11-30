@@ -2,7 +2,7 @@
 # Deja el entorno listo para el motor de dibujos (en la nube tras un reinicio, o en un Linux/Mac nuevo):
 #   bash dibujos/herramientas/instalar.sh
 # Comprueba node (>= 22.6), python3, ffmpeg (con libass para subtítulos), Playwright + Chromium y la fuente Inter;
-# instala lo de Python (numpy, Pillow, faster-whisper) y descarga una vez el modelo de voz «small» (~460 MB).
+# instala lo de Python (numpy, Pillow, faster-whisper, yt-dlp) y descarga una vez el modelo de voz «small» (~460 MB).
 # No gasta dinero ni crea cuentas. Si algo falla, dice qué falta y cómo ponerlo.
 set -u
 ok() { echo "  ✓ $*"; }; mal() { echo "  ✗ $*"; FALLOS=$((FALLOS+1)); }; FALLOS=0
@@ -15,6 +15,9 @@ if command -v ffmpeg >/dev/null; then ok "ffmpeg"; ffmpeg -hide_banner -filters 
 echo "== Python"
 python3 -m pip install -q numpy pillow faster-whisper 2>&1 | grep -v -i "warning" || true
 python3 -c "import numpy, PIL, faster_whisper" 2>/dev/null && ok "numpy, Pillow, faster-whisper" || mal "faltan paquetes de Python (python3 -m pip install numpy pillow faster-whisper)"
+echo "== yt-dlp (analizar canales de YouTube gratis, sin créditos de vidIQ)"
+python3 -m pip install -q -U yt-dlp 2>&1 | grep -v -i "warning" || true
+command -v yt-dlp >/dev/null && ok "yt-dlp $(yt-dlp --version)" || mal "yt-dlp no está (python3 -m pip install -U yt-dlp)"
 echo "== Modelo de voz (tiempos de cada palabra)"
 python3 -c "from faster_whisper import WhisperModel; WhisperModel('small', device='cpu', compute_type='int8')" >/dev/null 2>&1 && ok "modelo «small» listo" || mal "no se pudo descargar el modelo (necesita salida a huggingface.co)"
 echo "== Playwright + Chromium (render)"

@@ -102,3 +102,7 @@ terminar · publicar · medir`. Los pasos de abajo son lo que hace por dentro.
 
 ## Créditos de vidIQ
 NUNCA gastar créditos de vidIQ sin decir el coste y esperar el «sí» del usuario.
+Para analizar canales, PRIMERO yt-dlp (gratis, lo pone `instalar.sh`): lista de vídeos con vistas
+(`yt-dlp --flat-playlist --print "%(id)s|%(title)s|%(view_count)s" URL/shorts`), datos de cada vídeo
+(`--skip-download --ignore-no-formats-error --print ...`) y fotogramas en `https://i.ytimg.com/vi/<id>/frame0.jpg`.
+Desde la nube YouTube no deja bajar el vídeo ni los subtítulos: solo entonces vidIQ, preguntando antes.
