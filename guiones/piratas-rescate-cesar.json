@@ -1,0 +1,53 @@
+{
+ "titulo": "Pidieron rescate por él… y exigió MÁS",
+ "tema": "Julio César, secuestrado por piratas cilicios hacia el 75 a. C., exige que suban su rescate y luego los castiga.",
+ "dato": "El rehén pide MÁS rescate, manda en el barco y cumple la amenaza de la que se reían: era Julio César.",
+ "etapas": [
+  {
+   "etapa": "hook",
+   "que_hace": "HOOK (0-3 s): afirmación, pregunta o situación que despierta curiosidad YA. Primera frase ≤ 10 palabras, sin introducción.",
+   "texto": "Los piratas pidieron rescate por él… y se OFENDIÓ. «¿Solo veinte talentos? Yo valgo CINCUENTA»."
+  },
+  {
+   "etapa": "promesa",
+   "que_hace": "PROMESA: qué descubrirá el espectador si sigue viendo, sin desvelarlo.",
+   "texto": "Vas a ver cómo un secuestrado acabó mandando sobre sus propios secuestradores."
+  },
+  {
+   "etapa": "recompensa1",
+   "que_hace": "RECOMPENSA 1: el primer descubrimiento relevante, concreto y visual (cifra, lugar, fecha), y pronto.",
+   "texto": "Año 75 antes de Cristo. Un romano de 25 años viaja a Rodas y lo capturan cerca de una isla griega. Cincuenta talentos eran más de una tonelada de plata."
+  },
+  {
+   "etapa": "bucle1",
+   "que_hace": "BUCLE 1: una incógnita nueva relacionada con lo anterior (pregunta o «Pero…» que deja algo abierto).",
+   "texto": "Sus amigos se fueron a buscar el dinero y él se quedó solo con los piratas. ¿Qué hace un rehén durante 38 días?"
+  },
+  {
+   "etapa": "recompensa2",
+   "que_hace": "RECOMPENSA 2: información nueva que profundiza o CAMBIA lo que creíamos, conectada con el bucle 1.",
+   "texto": "Todo menos portarse como un rehén. Cuando quería dormir, les mandaba callar. Les leía sus poemas y, si no aplaudían, los llamaba bárbaros."
+  },
+  {
+   "etapa": "bucle2",
+   "que_hace": "BUCLE 2: eleva la expectativa hacia una revelación más importante («Y eso no es lo más raro.»).",
+   "texto": "Pero lo más raro era lo que les repetía cada día. «Cuando salga de aquí, os crucifico a todos». Y los piratas se partían de risa."
+  },
+  {
+   "etapa": "climax",
+   "que_hace": "CLÍMAX (65-90 % del guion): el descubrimiento principal; resuelve todas las incógnitas abiertas.",
+   "texto": "Llegó el rescate y lo soltaron. Pero él fue al puerto de Mileto, reunió unos barcos y volvió a la isla. Los pilló repartiéndose su plata. Y cumplió su promesa, palabra por palabra. Aquel rehén se llamaba Julio César."
+  },
+  {
+   "etapa": "cta",
+   "que_hace": "CTA: cierre breve y natural (≤ 14 palabras) con UNA sola acción; mejor si enlaza con el gancho (loop).",
+   "texto": "Sígueme, que hay más gente a la que le salió caro reírse."
+  }
+ ],
+ "fuentes": [
+  "Plutarco, Vidas paralelas: César, 1-2",
+  "Suetonio, Vida de los doce césares: Julio César, 4 y 74"
+ ],
+ "ritmo": "pausas (…), énfasis (MAYÚSCULAS) y ritmo para la locución",
+ "notas": "Título sin el nombre de César: la revelación del nombre es el remate. Historia real; detalles de diálogo dramatizados."
+}
