@@ -1,37 +1,37 @@
-# Publicar — <Título> (Citrino)
-(Modelo. Se rellena y se envía en el chat, en bloques para copiar, SIEMPRE después de entregar los dos MP4.
- Ejemplo completo: `dibujos/ejemplos/submarino/publicar.md`.)
+# Publicar — Pidieron rescate por él… y exigió MÁS (Citrino)
 
 ## Título
-<4-7 palabras, en español>
+Pidieron rescate por él… y exigió MÁS🏴‍☠️
 
 ## Descripción
-<Gancho en 1-2 líneas.> 👇
+Unos piratas lo secuestraron y pidieron 20 talentos de rescate. Él se ofendió: «Yo valgo por lo menos 50». 👇
 
-<1-2 líneas que amplíen la historia o el truco.>
+38 días después, los piratas descubrieron con quién se habían metido.
 
 Historia dramatizada.
 
-#Shorts #Curiosidades #<tema> #<tema>
+#Shorts #Historia #Curiosidades
 
 ## Etiquetas
-<10-15 etiquetas separadas por comas, en español>, citrino
+julio césar, piratas, roma, antigua roma, historia de roma, curiosidades de historia, historias reales, rescate, piratas cilicios, mileto, historia animada, datos curiosos, shorts de historia, citrino
 
 ## Comentario fijado
-<Una pregunta que invite a comentar>
+¿Tú le habrías pedido más rescate a los piratas o te habrías quedado calladito? 👀 Sígueme para más historias así.
 
 ## Ajustes
-- Categoría: Educación · Idioma: Español
+- Categoría: Entretenimiento · Idioma: Español
 - Audiencia: no es para niños · Contenido alterado/sintético: no (animación)
-- Miniatura del Short: <fotograma elegido>
+- Subtítulos: ya van en el vídeo; sube también out/subtitulos.srt
+- Miniatura del Short: el primer plano de César («Aquel rehén se llamaba Julio César»)
 
 ## Hora recomendada
-<día y hora, con el motivo>
+A la hora de siempre (12:30 hora de Colombia) para comparar con los anteriores.
 
-## Fuentes (opcional: solo si la historia se basa en algo real)
-- <fuente>
+## Fuentes
+- Plutarco, Vidas paralelas: César, 1-2.
+- Suetonio, Vida de los doce césares: Julio César, 4 y 74.
 
 ## Resultados a los 2 días (pedir la captura de YouTube Studio → Participación; copiar también a docs/RESULTADOS.md)
-- Vistas: · % que siguió viendo: · Duración media vista: · Retención al segundo 3: ·
+- Vistas: · % que se quedó a mirar: · Duración media vista: · Retención al segundo 3: ·
   Momento de abandono (segundo → etapa del guion): · Me gusta / comentarios / compartidos / suscriptores:
 - Lección:

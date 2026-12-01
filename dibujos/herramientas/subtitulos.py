@@ -11,6 +11,16 @@ ZINGO = "--zingo" in sys.argv; AMARILLO = ZINGO or "--amarillo" in sys.argv
 maxp = 2 if ZINGO else 1
 T = json.load(open("tiempos.json", encoding="utf-8"))
 P = [(p["p"], p["f0"] / 30, p["f1"] / 30) for p in T["palabras"] if p["f1"] > p["f0"]]
+# quitar.json (opcional, en la carpeta del vídeo): palabras que YA salen escritas en pantalla y no se repiten en los
+# subtítulos (regla del usuario). Formato: [["veinte", 1], ["talentos", 1], ...] = palabra (sin tildes) y su n-ésima vez.
+if os.path.exists("quitar.json"):
+    import unicodedata
+    nz = lambda w: re.sub(r"[^a-z0-9ñ]", "", "".join(c for c in unicodedata.normalize("NFD", w.lower()) if unicodedata.category(c) != "Mn"))
+    fuera = {(w, n) for w, n in json.load(open("quitar.json", encoding="utf-8"))}; vistas = {}; Q = []
+    for w in P:
+        k = nz(w[0]); vistas[k] = vistas.get(k, 0) + 1
+        if (k, vistas[k]) not in fuera: Q.append(w)
+    P = Q
 NUM = {"uno", "una", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez", "once", "doce", "veinte", "treinta",
        "cuarenta", "cincuenta", "cien", "ciento", "doscientos", "trescientos", "quinientos", "mil", "millón", "millones", "mitad", "doble"}
 grupos, act = [], []

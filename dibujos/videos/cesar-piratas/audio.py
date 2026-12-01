@@ -175,15 +175,23 @@ def dron(t0, t1, gain=0.15):    # oscuridad / espera: dron grave
     n = int((t1 - t0) * SR); td = np.arange(n) / SR
     place(music, lp_fast(((np.sin(2 * np.pi * 36.7 * td) + 0.5 * np.sin(2 * np.pi * 55 * td)) * np.minimum(1, td / 0.6)).astype(np.float32), 400), t0, gain)
 
-section(0.0, en("diez") - 0.25, TEMA, 1.0)                      # tema desde el gancho
-# silencio de 0,25 s antes del golpe («¡Diez metros!») y vuelve el tema
-place(music, timp(73.4, 1.2), en("diez"))
-section(en("diez"), en("cien") - 0.2, TEMA, 1.0)
-section(en("cien"), en("y"), ALEGRE, 1.1, brassg=0.12)          # «¡cien monedas!»: fanfarria
-for k, m in enumerate([62, 66, 69, 74]): place(music, brass([midi(m)], 0.3), en("cien") + k * 0.12, 0.08)
-comico(en("y"), en("silencio"))                                  # «se rió»: tramo cómico
-dron(en("silencio"), DUR)                                        # «silencio»: solo dron
-# (solemne: section(t0, t1, ACORDES, 0.8, drums=False, ost=False, brassg=0.11))
+
+# ===== «César y los piratas» =====
+section(0.0, en("cincuenta") - 0.3, TEMA, 1.0)                            # tema pirata desde el gancho
+place(music, timp(73.4, 1.2), en("cincuenta"))                            # silencio corto y golpe en CINCUENTA
+section(en("cincuenta"), en("ano") - 0.1, ALEGRE, 1.0, brassg=0.12)       # fanfarria chulesca
+for k, m in enumerate([62, 66, 69, 74]): place(music, brass([midi(m)], 0.3), en("cincuenta") + k * 0.12, 0.08)
+section(en("ano"), en("que", 1) - 0.1, TEMA, 0.8)                         # el viaje y la captura
+comico(en("que", 1), en("pero", 1) - 0.1)                                 # 38 días: callar, poemas, bárbaros
+dron(en("pero", 1), en("piratas", 3) - 0.1, 0.18)                         # la amenaza: solo dron
+place(music, timp(55, 1.4), en("crucifico"), 0.8)
+comico(en("piratas", 3) - 0.1, en("llego") - 0.1, 0.24)                   # se partían de risa
+section(en("llego"), en("pero", 2) - 0.1, TEMA, 0.6, drums=False)         # llega el rescate
+section(en("pero", 2), en("aquel") - 0.3, TEMA, 1.15, brassg=0.11)        # Mileto, vuelve, los pilla: épico
+dron(en("aquel") - 0.3, en("cesar"), 0.14)                                # silencio tenso antes del nombre
+place(music, timp(73.4, 1.4), en("cesar"))
+section(en("cesar"), DUR, ALEGRE, 1.1, brassg=0.13)                       # «Julio César»: fanfarria final
+for k, m in enumerate([62, 66, 69, 74]): place(music, brass([midi(m)], 0.35), en("cesar") + k * 0.12, 0.09)
 
 # ---------------- EFECTOS ----------------
 sfx = np.zeros(N, np.float32)
@@ -219,13 +227,20 @@ def flush(d=1.8):
     n = int(d * SR); t = np.arange(n) / SR
     return (lp_fast(noise(d), 1800) * np.sin(np.pi * t / d) * 1.2 + thunk(140, 0.3).tolist().__len__() * 0).astype(np.float32)
 
-# un «whoosh» en cada corte de plano (los barridos de cámara): las mismas palabras que PLANOS en story.js
-CUTS = [en("el"), en("y")]
-for c in CUTS: place(sfx, whoosh(0.3), c - 0.07 - 0.18, 0.45)
-place(sfx, splash(0.8), en("metros") + 0.3, 0.5)                # el cubo cae al pozo
-place(sfx, thunk(110, 0.3), en("diez"), 0.6)                     # golpe en la cifra
-place(sfx, ting(), en("cien"), 0.35); place(sfx, strike(), en("cien"), 0.4)  # «¡cien!»: brillo + golpe
-place(sfx, leaves(F(TOTAL_F) - en("y")), en("y"), 0.3)          # brisa de la tarde
+
+# un «whoosh» en cada corte de plano (cortes.json sale de SHOTS de story.js)
+for c in json.load(open("cortes.json")): place(sfx, whoosh(0.3), F(c) - 0.12, 0.4)
+place(sfx, water(DUR), 0.0, 0.12)                                          # mar de fondo todo el vídeo
+place(sfx, thunk(110, 0.3), en("ofendio"), 0.6)
+place(sfx, ting(), en("cincuenta"), 0.35); place(sfx, strike(), en("cincuenta"), 0.4)
+place(sfx, thunk(90, 0.3), en("capturan"), 0.6)
+place(sfx, ting(), en("tonelada"), 0.4)
+for k in range(6): place(sfx, ting(), en("cincuenta", 2) + 0.15 * k, 0.12)  # monedas cayendo
+place(sfx, hiss(0.6), en("callar"), 0.5)                                   # ¡SHHH!
+place(sfx, strike(), en("barbaros"), 0.45)
+place(sfx, thunk(70, 0.4), en("crucifico"), 0.5)
+place(sfx, thunk(120, 0.3), en("pillo"), 0.7); place(sfx, strike(), en("pillo"), 0.3)
+place(sfx, sting(), en("cesar") - 0.05, 0.35)
 
 def escribe(nombre, x):
     pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16)
