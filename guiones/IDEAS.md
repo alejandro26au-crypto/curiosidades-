@@ -98,3 +98,66 @@ Cada idea: gancho · cadena (R1 → bucle → R2 → clímax) · cifra para un i
     Bazalgette una red de alcantarillas enorme → clímax: además acabó con el cólera, que venía del agua sucia.
     Inserto: contador (kilómetros de alcantarillas), termómetro (calor). Decorado: río, Parlamento, cloacas.
     Fuentes: UK Parliament; Science Museum (Londres).
+
+---
+# Molde «Hizo algo raro… y ganó» (1 dic 2026)
+Copiado del canal @weirdlittlefactsydk (35.200 suscriptores en un mes). Sus éxitos: 82 agujeros en una tabla
+(11 M), paredes soldadas en la cisterna (9,5 M), vino y ladrillos (8,8 M), el ron que tiraba al mar (4,9 M).
+**Por qué funciona:** el título es un enigma que NO cuenta el final («Tiraba su ron al mar… y lo RECUPERABA»);
+un protagonista listo gana a alguien más poderoso; el vídeo empieza ya en la acción; el truco final se entiende
+en una frase. Si el título cuenta el final, fracasa (el de las ratas: 8.700 vistas).
+Se permite dramatizar (personajes, diálogos, cifras). En la descripción: «Historia dramatizada.»
+
+**NO repetir (ya los tiene la competencia):** ron, café y relojes al mar, 82 agujeros, cisterna, vino y ladrillos,
+caballo que contaba, puente 15 cm más corto, 4 agujeros en el puente, burro en la frontera, hombre en la caja,
+caballo de Troya, ¡ding! del jefe, juicio a las ratas, vasijas de serpientes, torre y tiempo, bomba y samuráis,
+carteras devueltas, bolas de acero, deportivo del millonario, oro en ácido, ajedrez, barbero, tele de los goles,
+sal y refrescos, caminar más en el aeropuerto, té envenenado, bola de oro en el escaparate, zanahorias.
+
+Orden = las que creo más virales primero (título que choca + truco que se entiende al instante + se puede dibujar).
+Las marcadas con 🏛️ son de Roma o de la Antigüedad: el kit de los romanos las dibuja casi sin piezas nuevas.
+
+1. 🏛️ **Los piratas pidieron rescate… y él les exigió MÁS🏴‍☠️** — Julio César, secuestrado a los 25 años.
+   Gancho: los piratas piden 20 talentos y César se ríe: «Valgo por lo menos 50». Bucle: les recita poemas, los
+   regaña, les promete que los crucificará y ellos se ríen. Clímax: pagado el rescate, vuelve con barcos… y cumple.
+   Decorado: barco pirata, isla griega, legionarios del kit. Inserto: «20 → 50 talentos».
+2. 🏛️ **Tenía los mejores BOMBEROS de Roma… y no apagaban NADA🔥** — Marco Craso.
+   Gancho: una casa arde y sus bomberos se cruzan de brazos. Bucle: Craso le ofrece al dueño comprarle la casa,
+   ardiendo, por una miseria. Clímax: cuando firma, la apagan; así se convirtió en el hombre más rico de Roma.
+   Decorado: calle romana de noche, insulae, toga (Craso) y obreros del kit.
+3. **Puso GUARDIAS a su campo de patatas… para que se las ROBARAN🥔** — Federico el Grande (o Parmentier).
+   Gancho: nadie quiere comer patatas. Bucle: el rey las declara «verdura real» y pone soldados… que vigilan mal a
+   propósito. Clímax: los campesinos las roban de noche, las plantan y medio país acaba comiéndolas.
+4. **Pidió que quitaran los M&M MARRONES… y salvó su concierto🍫** — Van Halen.
+   Gancho: un contrato de 50 páginas exige un bol de M&M sin los marrones. Parece un capricho de estrella.
+   Clímax: era una trampa: si veía uno marrón, sabía que no habían leído el contrato y revisaba el escenario, que
+   pesaba toneladas y podía caerse. (Decorado de concierto: hace falta escenario nuevo en el estilo del kit.)
+5. 🏛️ **Mandó barcos de PAJA al enemigo… y volvió con 100.000 FLECHAS🏹** — Zhuge Liang (China).
+   Gancho: le ordenan fabricar 100.000 flechas en 3 días o morir. Bucle: no fabrica ninguna; llena 20 barcos de
+   muñecos de paja y sale de noche con niebla. Clímax: el enemigo dispara a ciegas y las flechas se clavan en la paja.
+6. **Inventó un PUEBLO en su mapa… y alguien lo CONSTRUYÓ🗺️** — Agloe (Nueva York).
+   Gancho: unos cartógrafos meten un pueblo falso para pillar a quien les copie. Bucle: años después lo ven en el
+   mapa de la competencia y los demandan. Clímax: la competencia demuestra que el pueblo existe: alguien vio el mapa
+   y abrió allí una tienda llamada «Agloe».
+7. 🏛️ **Predijo que la LUNA iba a desaparecer… y le dieron de comer🌑** — Colón en Jamaica, 1504.
+   Gancho: náufragos sin comida y los nativos dejan de dársela. Bucle: Colón amenaza con que su dios les quitará la
+   luna. Clímax: tenía un almanaque con el eclipse; la luna se pone roja y vuelven corriendo con comida.
+8. **Abrió las PUERTAS de su ciudad… y el ejército enemigo HUYÓ🏯** — Zhuge Liang, la «ciudad vacía».
+   Gancho: 150.000 soldados llegan y él solo tiene unos pocos. Clímax: abre las puertas, barre la entrada y toca
+   música en la muralla; el general enemigo piensa que es una trampa y se va.
+9. **Mandó MONOPOLYS a los prisioneros… y se ESCAPARON🎲** — Segunda Guerra Mundial (MI9).
+   Gancho: el enemigo deja pasar juegos de mesa para los presos. Clímax: dentro del tablero había mapas de seda,
+   una brújula y dinero de verdad escondido entre los billetes falsos.
+10. 🏛️ **Ató ANTORCHAS a 2.000 vacas… y se escapó de Roma🐂** — Aníbal, 217 a. C.
+   Gancho: los romanos lo tienen atrapado en un valle. Clímax: de noche suelta vacas con fuego en los cuernos
+   hacia el monte; los romanos creen que es su ejército escapando por ahí y él sale por el paso libre.
+11. **Enterró sus coches FALSOS… y engañó a Hitler🎈** — el «ejército fantasma» (tanques hinchables).
+   Gancho: un tanque que levantan entre dos soldados. Clímax: cientos de tanques de goma, ruidos grabados y
+   huellas falsas hicieron creer al enemigo que el ataque venía por otro sitio.
+12. **Vendió la TORRE EIFFEL… dos veces🗼** — Victor Lustig, 1925.
+   Gancho: un estafador convence a chatarreros de que París va a desmontar la torre. Bucle: el comprador paga
+   y le da vergüenza denunciarlo. Clímax: Lustig vuelve un mes después y lo intenta otra vez.
+
+Reservas: Robert-Houdin y la caja que nadie podía levantar (imán); la mosca pintada en los urinarios de Ámsterdam;
+Sun Bin, que cada noche encendía menos fogatas para fingir que su ejército desertaba; Vespasiano y el impuesto
+sobre la orina («el dinero no huele»); Tales de Mileto, que alquiló todas las prensas de aceite.
