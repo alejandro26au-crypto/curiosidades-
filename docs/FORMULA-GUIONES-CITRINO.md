@@ -32,7 +32,7 @@ No entregar el primer borrador como resultado definitivo.
 2. Auditoría final y puntuación.
 3. Guion limpio listo para locución.
 4. Indicaciones de pausas, énfasis y ritmo.
-5. Fuentes cuando existan afirmaciones que requieran verificación.
+5. Fuentes, si la historia se basa en algo real (opcional).
 
 **OBJETIVO:** construir una secuencia de descubrimientos donde cada revelación genere interés por la siguiente.
 
@@ -50,4 +50,6 @@ las partes débiles.
 Comprueba que todas las promesas se resuelvan, que el clímax sea satisfactorio y que el guion funcione naturalmente
 en voz alta.
 
-No inventes tensión, datos ni revelaciones para aumentar artificialmente la retención.
+**Cambio del usuario (1 dic 2026):** se permite dramatizar e inventar personajes, diálogos, cifras y giros si hacen
+el vídeo más entretenido y viral. Lo único que se pide es que la historia tenga sentido y que toda promesa se resuelva.
+En la descripción va una línea «Historia dramatizada».

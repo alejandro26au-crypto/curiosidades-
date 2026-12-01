@@ -16,12 +16,14 @@ Háblale al usuario en español sencillo y corto.
 - Columna vertebral, no jaula: más o menos bucles y recompensas según la duración. Valor desde el primer segundo.
 - Cada segmento aporta información o curiosidad; primera recompensa rápido; interés que crece; sin bucles artificiales,
   anticipaciones repetidas ni relleno; narración fluida; toda promesa se resuelve.
-- **No inventar tensión, datos ni revelaciones.** Datos reales comprobados en fuentes fiables.
+- **Se puede dramatizar e inventar** (decisión del usuario, 1 dic 2026): personajes, diálogos, cifras y detalles
+  valen si hacen la historia más entretenida y viral. Lo que manda es entretener y que se vea hasta el final.
+  En la descripción, una línea corta «Historia dramatizada» (como hace @weirdlittlefactsydk, 4,9 M de vistas con ella).
 - **Auditoría obligatoria** sobre 100 (gancho, promesa, recompensas, bucles, clímax, ritmo, CTA). Con < 90: buscar
   puntos de abandono y redundancias, reescribir lo débil y volver a auditar. Nunca entregar el primer borrador.
   Leerlo en voz alta: tiene que sonar natural.
 - **Entrega (siempre, en este orden):** 1) guion por las 8 etapas; 2) auditoría y nota; 3) guion limpio para locución
-  (bloque para copiar); 4) pausas, énfasis y ritmo; 5) fuentes.
+  (bloque para copiar); 4) pausas, énfasis y ritmo; 5) fuentes (si las hay).
 - NO usar la fórmula de Benthara (misterio/rival) ni la de Zingo para Citrino.
 - Canal en español. **La duración NO es fija: la marca la fórmula narrativa** (las 8 etapas con los bucles y
   recompensas que el tema necesite, sin relleno). Para estimarla antes de grabar:
@@ -59,7 +61,7 @@ terminar · publicar · medir`. Los pasos de abajo son lo que hace por dentro.
    `subtitulos.py` (siempre el `.srt` para subirlo) → `terminar.sh` dos veces (`SUBS=1` si se quieren quemados; estilo del usuario por defecto: una palabra, minúsculas, sin puntuación, tamaño medio, sin amarillo).
 7. Revisar la hoja final, enviar los dos MP4.
 8. **Siempre después de los MP4:** la ficha para publicar en bloques para copiar (título de 4-7 palabras, descripción
-   con datos reales y hashtags, etiquetas, comentario fijado, ajustes de YouTube, hora recomendada, fuentes), en
+   con gancho, nota de historia dramatizada y hashtags, etiquetas, comentario fijado, ajustes de YouTube, hora recomendada, fuentes), en
    español, guardada en `dibujos/videos/<nombre>/publicar.md` (modelo: `dibujos/plantilla/publicar.md`).
 9. **A los 2 días de publicar:** pedir la captura de YouTube Studio (Participación) y apuntarla en
    `docs/RESULTADOS.md` con el momento de abandono y su etapa del guion (para medir la fórmula).

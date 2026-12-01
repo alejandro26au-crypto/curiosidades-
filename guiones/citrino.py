@@ -68,7 +68,7 @@ def texto(fi, k):
 def nuevo(titulo, bucles=2):
     et = [{"etapa": k, "que_hace": d, "texto": ""} for k, d in ETAPAS
           if not (k in ("recompensa3", "bucle3") and bucles < 3) and not (k == "bucle2" and bucles < 2)]
-    fi = {"titulo": titulo, "tema": "", "dato": "el hecho central comprobado, en una línea", "hipotesis": False,
+    fi = {"titulo": titulo, "tema": "", "dato": "la idea central (el truco o giro de la historia), en una línea",
           "etapas": et, "fuentes": [], "ritmo": "pausas (…), énfasis (MAYÚSCULAS) y ritmo para la locución", "notas": ""}
     os.makedirs("guiones", exist_ok=True)
     ruta = os.path.join("guiones", slug(titulo) + ".json")
@@ -147,12 +147,9 @@ def auditar(fi):
     if len(pal(t["cta"])) > 14: quita("CTA", 2, "CTA largo: ≤ 14 palabras.")
     if len(re.findall(_ACCIONES, todo.replace(t["cta"], ""), re.I)) > 0: quita("CTA", 2, "Hay llamadas a la acción fuera del CTA: solo al final.")
     # DATOS
-    fuentes = fi.get("fuentes") or []
-    if not fuentes: fallos.append("Faltan «fuentes»: verifica cada dato en fuentes fiables.")
-    elif len(fuentes) < 2: quita("datos", 4, "Solo una fuente: contrasta los datos clave con al menos dos.")
-    if not fi.get("dato") or fi.get("dato", "").startswith("el hecho central"): quita("datos", 3, "Falta «dato»: el hecho central comprobado, en una línea.")
-    if fi.get("hipotesis") and not re.search(_HIPOTESIS, todo, re.I):
-        quita("datos", 5, "La ficha marca una hipótesis, pero el guion la cuenta como hecho: di «se cree…», «los científicos piensan…».")
+    # Desde el 1 dic 2026 se permite dramatizar e inventar (decisión del usuario): las fuentes son opcionales.
+    if not fi.get("dato") or fi.get("dato", "").startswith(("el hecho central", "la idea central")):
+        quita("datos", 3, "Falta «dato»: la idea central (el truco o giro de la historia), en una línea.")
     titulo = (fi.get("titulo") or "").strip()
     if titulo and not 4 <= len(titulo.split()) <= 7: quita("gancho", 2, f"Título de {len(titulo.split())} palabras: 4-7, con curiosidad.")
     nota = sum(v[0] for v in d.values())
