@@ -377,10 +377,10 @@ export const fxAt = (f, T) => {
       for (let i = 0; i < 9; i++) { const k = clamp((f - en('cincuenta', 2) - i * 4) / 22); if (k > 0 && k < 1) out.push(FX('coin', coin, [1.4 + (i % 3) * 0.5,  Math.max(D + 0.08, D + 2.6 - 4 * k * k + 1.2 * k), -1.0 + i * 0.25], 0.16, { roll: q(k * 9 + i, 1), tint: '#e2e8ef' })); }
       break; }
     case 'dias': rot('r38', '38 DÍAS', '#ffd23a', en('38'), S.b); break;
-    case 'dormir': if (f >= en('callar')) pal('wsh', '¡SHHH!', '#ffffff', en('callar'), [IS[0] - 0.4, D + 2.4, IS[2] + 2.8], 1.2); break;
+    case 'dormir': rot('rsh', '¡SHHH!', '#ffffff', en('callar'), S.b, 0.3, 0.7); break;
     case 'barbaros': pal('wb', '¡BÁRBAROS!', '#ff5a3a', en('barbaros'), [IS[0] - 0.4, D + 2.5, IS[2] + 2.6], 1.7); break;
     case 'risa': { for (const [i, x] of [[0, 0.4], [1, 2.0], [2, 3.1], [3, -1.2]]) { const t = ((f * 0.03) + i * 0.27) % 1; out.push(FX('ja' + i + q(t, 1), (p) => word(p, 'JA', '#ffd23a', 1), [IS[0] + x + 0.3, D + 2.3 + t * 0.8, IS[2] + 1.0], 1.5, { alpha: q(Math.sin(t * Math.PI), 2), order: 6 })); } break; }
-    case 'cesar': pal('wc', 'JULIO CÉSAR', '#ffd23a', en('julio'), [IS[0], D + 2.35, IS[2] + 8.1], 1.25); break;
+    case 'cesar': rot('rc', 'JULIO CÉSAR', '#ffd23a', en('julio'), S.b, 0.33, 0.95); break;
   }
   return out;
 };
