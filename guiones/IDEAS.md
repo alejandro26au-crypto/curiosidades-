@@ -151,7 +151,7 @@ Las marcadas con 🏛️ son de Roma o de la Antigüedad: el kit de los romanos 
 10. 🏛️ **Ató ANTORCHAS a 2.000 vacas… y se escapó de Roma🐂** — Aníbal, 217 a. C.
    Gancho: los romanos lo tienen atrapado en un valle. Clímax: de noche suelta vacas con fuego en los cuernos
    hacia el monte; los romanos creen que es su ejército escapando por ahí y él sale por el paso libre.
-11. **Enterró sus coches FALSOS… y engañó a Hitler🎈** — el «ejército fantasma» (tanques hinchables).
+11. **Sus TANQUES pesaban como una almohada… y engañaron a Hitler🎈** — el «ejército fantasma» (tanques hinchables).
    Gancho: un tanque que levantan entre dos soldados. Clímax: cientos de tanques de goma, ruidos grabados y
    huellas falsas hicieron creer al enemigo que el ataque venía por otro sitio.
 12. **Vendió la TORRE EIFFEL… dos veces🗼** — Victor Lustig, 1925.
